@@ -22,3 +22,15 @@ while i <= 5:
     print('* ' * i)
     i += 1
 ```
+
+## Make Comments
+single row use `#`
+multiple row use triple quotes " ''' "
+```
+'''
+Multiple rows
+1
+2
+3
+'''
+```
