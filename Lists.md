@@ -64,3 +64,28 @@ list1.append(4)
 # list1 = [1, 2, 3, 4]
 # list2 = [1, 2, 3]
 ```
+# Example : Remove the same numbers in the list
+## Version 1 : While loop ver. , using 1 list
+```
+numbers3 = [1, 2, 3, 4, 5, 6, 6, 7, 7, 1, 1, 1, 1]
+is_run = True
+i = 0
+while is_run:
+    holdedNum = numbers3[i]
+    while numbers3.count(holdedNum) > 1:
+        numbers3.remove(holdedNum)
+    if i < len(numbers3) -1:
+        i += 1
+    else:
+        is_run = False
+print(numbers3)
+```
+## Version 2 : For loop ver. , using 2 list
+```
+list1 = [1, 1, 2, 2, 4, 5, 6, 6, 4, 3, 4, 5, 2, 1]
+unique = []
+for number in list1:
+    if unique.count(number) == 0:
+        unique.append(number)
+# unique = [1, 2, 4, 5, 6, 3]
+```
