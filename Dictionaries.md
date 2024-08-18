@@ -1,0 +1,46 @@
+### Define Dictionary
+* Each key is case sensetive
+```
+exampleDictionary = {
+"key": "keys_equal_data"
+}
+```
+* Each key must be unique
+```
+num_to_word = {
+"1": "one",
+"2": "two",
+"3": "three",
+"4": "four",
+"5": "five",
+"6": "six",
+"7": "seven",
+"8": "eight",
+"9": "nine" 
+}
+```
+# Read Tuple Data
+## Read Like list
+if we use like list, like this 
+``` 
+num_to_word("9")
+``` 
+program return `nine` but coming value doesnt match any dictionary key, like this
+```
+num_to_word("19")
+```
+program give it crash and stopped, how can we solve this critic problem...
+## Get : return dictionary key data
+2 tpye uses
+1. Type use cases is doesnt take default argument
+```
+num_to_word.get("9")
+# Program return 'nine' value and keep runing
+num_to_word.get("10")
+# Program return 'None' value and keep runing
+```
+2. Type use cases is take default argument
+```
+num_to_word.get("10", "Invalid number")
+# Program return 'Invalid number' value and keep runing
+```
