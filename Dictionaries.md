@@ -19,18 +19,20 @@ num_to_word = {
 "9": "nine" 
 }
 ```
-# Read Tuple Data
-## Read Like list
+# Read Data
+## Method 1 : Read Like list
 if we use like list, like this 
 ``` 
 num_to_word("9")
+# output : nine
 ``` 
-program return `nine` but coming value doesnt match any dictionary key, like this
+if coming value doesnt match any dictionary key, like this
 ```
 num_to_word("19")
+# output : Program give it crash
 ```
 program give it crash and stopped, how can we solve this critic problem...
-## Get : return dictionary key data
+## Method 2 : Get : return dictionary key data
 2 tpye uses
 1. Type use cases is doesnt take default argument
 ```
@@ -43,4 +45,15 @@ num_to_word.get("10")
 ```
 num_to_word.get("10", "Invalid number")
 # Program return 'Invalid number' value and keep runing
+```
+# Write Data
+Some cases we add new key in dictionaries
+```
+print(num_to_word.get("10"))
+# Output : None
+
+num_to_word["10"] = "ten"
+
+print(num_to_word.get("10"))
+# Output : ten
 ```
