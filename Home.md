@@ -9,3 +9,8 @@ Welcome to the HelloPython wiki!
 * [Remove, Clear](https://github.com/selcukdinc/HelloPython/wiki/Lists#remove---clear)
 * [Count, Copy](https://github.com/selcukdinc/HelloPython/wiki/Lists#count-copy)
 * [Example : Remove same number](https://github.com/selcukdinc/HelloPython/wiki/Lists#example--remove-the-same-numbers-in-the-list)
+## Tuples
+* [Tuples - short](https://github.com/selcukdinc/HelloPython/wiki/Tuples)
+## Dictionaries
+* [Read Data](https://github.com/selcukdinc/HelloPython/wiki/Dictionaries#read-data)
+* [Write Data](https://github.com/selcukdinc/HelloPython/wiki/Dictionaries#write-data)
